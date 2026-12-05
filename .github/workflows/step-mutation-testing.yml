@@ -22,7 +22,7 @@ jobs:
           dotnet-version: ${{ env.MAJOR_DOTNET_VERSION }}.0.x
       - name: Install Stryker
         run: |
-          dotnet tool install -g dotnet-stryker
+          dotnet tool install -g dotnet-stryker --version 5.2.0
       - name: Run Stryker
         run: |
           dotnet stryker --since:${{ inputs.comparison }}
