@@ -6,7 +6,7 @@ on:
         description: 'The comparison to use for the mutation testing'
         required: true
 env:
-  MAJOR_DOTNET_VERSION: 8
+  MAJOR_DOTNET_VERSION: 11
         
 jobs:
   mutation-testing:
