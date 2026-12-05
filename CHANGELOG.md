@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Upgraded the unit test project to xUnit v3 and updated Cake test execution for Microsoft Testing Platform reporting (#122)
 - Upgraded Stryker.NET to version 5.2.0 for mutation testing (#171)
 - Dropped .NET 8 support, added .NET 11 support, and updated all pipeline operations to use .NET 11 (#173)
 
