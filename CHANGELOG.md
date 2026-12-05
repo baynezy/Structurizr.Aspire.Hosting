@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Upgraded Stryker.NET to version 4.16.0 for mutation testing (#171)
+- Upgraded Stryker.NET to version 5.2.0 for mutation testing (#171)
 - Dropped .NET 8 support, added .NET 11 support, and updated all pipeline operations to use .NET 11 (#173)
 
 ## [1.0.0.9] - 2026-09-10
