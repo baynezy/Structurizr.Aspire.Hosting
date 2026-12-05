@@ -24,7 +24,7 @@ jobs:
     - name: Setup .NET Core
       uses: actions/setup-dotnet@v6.0.0
       with:
-        dotnet-version: 8.0.x
+        dotnet-version: 11.0.x
     - name: Restore
       uses: cake-build/cake-action@v3
       with:
